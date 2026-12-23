@@ -1,8 +1,8 @@
-# cyano-vert
+# cyanovert
 
 Turn photos into digital negatives for cyanotype printing, right in your browser.
 
-**Use it:** https://awlobo.com/cyano-vert/
+**Use it:** https://awlobo.com/cyanovert/
 
 Drop in one or more photos and get back grayscale, inverted PNG copies at the same
 resolution, ready to print on transparency film. Everything runs locally in your browser:
@@ -10,7 +10,7 @@ no photo is ever uploaded.
 
 ## What it does
 
-For each JPEG or PNG you add, cyano-vert:
+For each JPEG or PNG you add, cyanovert:
 
 1. Applies the EXIF orientation, so the output is upright.
 2. Converts it to grayscale using Rec.709 luminance: `Y = 0.2126R + 0.7152G + 0.0722B`.

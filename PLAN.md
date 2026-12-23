@@ -1,4 +1,4 @@
-# cyano-vert: plan
+# cyanovert: plan
 
 A static web app that turns photos into digital negatives for cyanotype printing.
 You upload one or more photos and get back grayscale, inverted copies at the same resolution.
