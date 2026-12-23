@@ -45,8 +45,8 @@ npm run build     # type-check and build into dist/
 npm run preview   # serve the built site
 ```
 
-The app is Vite + vanilla TypeScript with one dependency, [fflate](https://github.com/101arrowz/fflate),
-for the ZIP download. Image processing happens in a Web Worker on an `OffscreenCanvas`, using the
+The app is Vite + vanilla TypeScript with two dependencies: [fflate](https://github.com/101arrowz/fflate)
+for the ZIP download and the Cinzel Decorative font for the title. Image processing happens in a Web Worker on an `OffscreenCanvas`, using the
 browser's own decoder and PNG encoder.
 
 | File | Purpose |
